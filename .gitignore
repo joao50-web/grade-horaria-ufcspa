@@ -1,0 +1,15 @@
+# Ambiente virtual
+backend/venv/
+
+# Banco local
+backend/*.db
+
+# Node
+frontend/node_modules/
+
+# Build
+frontend/dist/
+
+# Sistema
+__pycache__/
+.env
